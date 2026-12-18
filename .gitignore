@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Private files/folders:
+.env
+logs/
+sessions/
+
+# Local assignment materials
+/README.md
+/sample README template/
