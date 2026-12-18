@@ -1,0 +1,70 @@
+[
+  {
+    "timestamp": "2026-12-18T16:26:22.492881",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-001"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  },
+  {
+    "timestamp": "2026-12-18T16:26:22.492881",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-002"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  },
+  {
+    "timestamp": "2026-12-18T16:26:27.689983",
+    "tool_name": "calculator",
+    "input": {
+      "expression": "69300 - 22000"
+    },
+    "output": "Successful tool call result: 47300"
+  },
+  {
+    "timestamp": "2026-12-18T16:27:52.727848",
+    "tool_name": "document_search",
+    "input": {
+      "query": "INV-001",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 0}"
+  },
+  {
+    "timestamp": "2026-12-18T16:27:55.919019",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-001"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  },
+  {
+    "timestamp": "2026-12-18T16:29:18.147559",
+    "tool_name": "document_search",
+    "input": {
+      "query": "Acme Corporation",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 1}"
+  },
+  {
+    "timestamp": "2026-12-18T16:29:20.772766",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-001"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  }
+]

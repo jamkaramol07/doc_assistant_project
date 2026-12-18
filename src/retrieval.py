@@ -52,6 +52,7 @@ class SimulatedRetriever:
 
                 Subtotal: $20,000
                 Tax (10%): $2,000
+                Total: $22,000
 
                 Payment Terms: Net 30 days
                 """,

@@ -1,0 +1,64 @@
+[
+  {
+    "timestamp": "2026-12-13T06:32:37.947134",
+    "tool_name": "document_search",
+    "input": {
+      "query": "all available documents",
+      "search_type": "all",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 0}"
+  },
+  {
+    "timestamp": "2026-12-13T06:32:37.948137",
+    "tool_name": "document_statistics",
+    "input": {},
+    "output": "{'stats': {'total_documents': 5, 'documents_with_amounts': 4, 'total_amount': 466250.0, 'average_amount': 116562.5, 'document_types': {'invoice': 3, 'contract': 1, 'claim': 1}, 'min_amount': 2450.0, 'max_amount': 214500.0}}"
+  },
+  {
+    "timestamp": "2026-12-13T06:32:44.660839",
+    "tool_name": "document_search",
+    "input": {
+      "query": "invoice",
+      "search_type": "type",
+      "doc_type": "invoice",
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 3}"
+  },
+  {
+    "timestamp": "2026-12-13T06:32:44.661844",
+    "tool_name": "document_search",
+    "input": {
+      "query": "contract",
+      "search_type": "type",
+      "doc_type": "contract",
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 1}"
+  },
+  {
+    "timestamp": "2026-12-13T06:32:44.662846",
+    "tool_name": "document_search",
+    "input": {
+      "query": "claim",
+      "search_type": "type",
+      "doc_type": "claim",
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 1}"
+  }
+]

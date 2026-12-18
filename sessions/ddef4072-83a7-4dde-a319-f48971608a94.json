@@ -1,0 +1,2541 @@
+{
+  "session_id": "ddef4072-83a7-4dde-a319-f48971608a94",
+  "user_id": "amol0909",
+  "conversation_history": [
+    {
+      "user_input": "Compare the total for INV-001 and INV-002",
+      "messages": [
+        {
+          "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+        },
+        {
+          "content": "Compare the total for INV-001 and INV-002",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"doc_id\": \"INV-001\"}",
+              "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+              "status": "completed"
+            },
+            {
+              "arguments": "{\"doc_id\": \"INV-002\"}",
+              "call_id": "call_8aab137326654739bae967725f46529b",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "created_at": 1797591380.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_d16a3756282043708ea07838f9fc68b3",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_8aab137326654739bae967725f46529b",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 828,
+            "output_tokens": 54,
+            "total_tokens": 882,
+            "input_token_details": {
+              "cache_creation": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+          "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+          "tool_call_id": "call_8aab137326654739bae967725f46529b",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"expression\":\"69300 - 22000\"}",
+              "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "name": "calculator",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "created_at": 1797591383.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "69300 - 22000"
+              },
+              "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1129,
+            "output_tokens": 23,
+            "total_tokens": 1152,
+            "input_token_details": {
+              "cache_creation": 1126,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "47300",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+          "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "created_at": 1797591389.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1165,
+            "output_tokens": 58,
+            "total_tokens": 1223,
+            "input_token_details": {
+              "cache_creation": 36,
+              "cache_read": 1126
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        }
+      ],
+      "intent": {
+        "intent_type": "calculation",
+        "confidence": 0.96,
+        "reasoning": "The user wants to compare two invoice totals, which may require calculating the difference."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user asked to compare the totals for INV-001 and INV-002. The retrieved invoices show a total of $22,000 for INV-001 (Acme Corporation) and $69,300 for INV-002 (TechStart Inc.). The calculator confirmed that INV-002 is $47,300 higher. No unresolved questions.",
+      "active_documents": [
+        "INV-001",
+        "INV-002"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+          },
+          {
+            "content": "Compare the total for INV-001 and INV-002",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"doc_id\": \"INV-001\"}",
+                "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+                "status": "completed"
+              },
+              {
+                "arguments": "{\"doc_id\": \"INV-002\"}",
+                "call_id": "call_8aab137326654739bae967725f46529b",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+              "created_at": 1797591380.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_d16a3756282043708ea07838f9fc68b3",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_8aab137326654739bae967725f46529b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 828,
+              "output_tokens": 54,
+              "total_tokens": 882,
+              "input_token_details": {
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+            "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+            "tool_call_id": "call_8aab137326654739bae967725f46529b",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"expression\":\"69300 - 22000\"}",
+                "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "name": "calculator",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+              "created_at": 1797591383.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "69300 - 22000"
+                },
+                "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1129,
+              "output_tokens": 23,
+              "total_tokens": 1152,
+              "input_token_details": {
+                "cache_creation": 1126,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "47300",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+            "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+              "created_at": 1797591389.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1165,
+              "output_tokens": 58,
+              "total_tokens": 1223,
+              "input_token_details": {
+                "cache_creation": 36,
+                "cache_read": 1126
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          }
+        ],
+        "structured_response": {
+          "expression": "69300 - 22000",
+          "result": 47300.0,
+          "explanation": "INV-001 totals $22,000.00 and INV-002 totals $69,300.00. Subtracting the two totals shows that INV-002 is $47,300.00 higher.",
+          "units": "$",
+          "timestamp": "2026-12-18T00:00:00+00:00"
+        }
+      },
+      "tools_used": [
+        "document_reader",
+        "document_reader",
+        "calculator"
+      ],
+      "session_id": "ddef4072-83a7-4dde-a319-f48971608a94",
+      "user_id": "amol0909",
+      "actions_taken": [
+        "classify_intent",
+        "calculation_agent"
+      ]
+    },
+    {
+      "user_input": "What is the total for INV-001",
+      "messages": [
+        {
+          "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+        },
+        {
+          "content": "Compare the total for INV-001 and INV-002",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"doc_id\": \"INV-001\"}",
+              "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+              "status": "completed"
+            },
+            {
+              "arguments": "{\"doc_id\": \"INV-002\"}",
+              "call_id": "call_8aab137326654739bae967725f46529b",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "created_at": 1797591380.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_d16a3756282043708ea07838f9fc68b3",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_8aab137326654739bae967725f46529b",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 828,
+            "output_tokens": 54,
+            "total_tokens": 882,
+            "input_token_details": {
+              "cache_creation": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+          "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+          "tool_call_id": "call_8aab137326654739bae967725f46529b",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"expression\":\"69300 - 22000\"}",
+              "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "name": "calculator",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "created_at": 1797591383.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "69300 - 22000"
+              },
+              "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1129,
+            "output_tokens": 23,
+            "total_tokens": 1152,
+            "input_token_details": {
+              "cache_creation": 1126,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "47300",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+          "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "created_at": 1797591389.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1165,
+            "output_tokens": 58,
+            "total_tokens": 1223,
+            "input_token_details": {
+              "cache_creation": 36,
+              "cache_read": 1126
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n                      IMPORTANT:\n                      You provide information for the user's query ONLY based on the documents available to you. \n                      If the answer is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_622e88c4-abf1-454a-b607-329744d764c3"
+        },
+        {
+          "content": "What is the total for INV-001",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_589db413-664e-46f8-ab4b-e012b716d728"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"query\":\"INV-001\"}",
+              "call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+              "name": "document_search",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511af6db487d0a88de6813d4faaa8",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+            "created_at": 1797591470.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "INV-001"
+              },
+              "id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1389,
+            "output_tokens": 20,
+            "total_tokens": 1409,
+            "input_token_details": {
+              "cache_creation": 1386,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "No documents found matching your search criteria.",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "lc_eab7e686-a7dd-4267-a534-09a24262ce63",
+          "tool_call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "id": "rs_015c55821b710ffb006b2511b24ac887d08d322130a4dde904",
+              "summary": [],
+              "type": "reasoning",
+              "content": [],
+              "encrypted_content": "gAAAAABrJRG0YA85v5UUU4ktm0wISWgqMmGu24UTcIIIQQUbwzLj8GpSvJAVchH9dvlacZVuPrYDdP0G-FZpvPXzcsnNAJqO7VMeboaZJXfDqKgXGn4BrJ1B7iNI6KLnJtx3PKXNX8iE0p3vPMahwB6BpVhIYHeyiCNtVfnoGtZk8dd3fB8jViGMJOniqVRnJhmWpOM5UXHE-f1qhOy5nUjWPSugV8LfYF7oCUNGgwU5sCQM_8ivgH20XGlFuPEmZEEylELpbUlu6OlTyI1e-8DlVjVrYUxncEHn0X5orUr_PJNytmz8CR_Tov5Q2jOFlMwgi6YgssyUuHfbb-KZmmeFB_RJC2jCgSom6ImcFXOaUbFkozWO6rwCqaT3axuMtywJfs0wxo_ajb-ZoLdtuof-api2Q7ZnyHZwpfA8143oc2BBxF8inKL5_lb4hmFxg4Zv85p0glWOAUQhS5MMbsKI559rrVNCrNj8MPXj1yJ2aVunOuGEmWP6j9XdK7Badu1j-T68ydZTFkW6uKoFlKWtoQl9ejT-TRy_ihz5JRZgWSvt627OMV3jC0To97N4urpdU5ciuhjK7ZpLZgbGG5KwVWMha67JjNtl1R5ZhkdVZN1uqjEdCDFBLJ09VoAPEEjcY1T-w0ZVu8ScMrxNziZ44JElSSt7KndM-Zv2mlOKNUZuWxJ8lUpo4P2PjPSf_rihojEGtQs4iEEzZ-gaRxzOWLhl3_Z1vjyevV9JlPGzQYth33-YMVgaFG9CFudIlU-hACAKYjO3Od2prrtw1t1sHTsL3dPthPvdq5ae5NbaeiRhUc2QKCuVVA6QwYM1F9egQYVPk_HEm2P7qx6xcxlzMywRWpiw3RDsKyQvVexOwR_SWEKEf_IfOa1ZHpkBx-X6NGQq8szEUIHe4lbEkFy8qGNQP7RZGuQ9HIDZ6xi-i9CRWvB4qU3VrpYTj4-R4S-NB9qm3Rf5HDqEMP8dHzvyzSwbeq60n7m8nJRA9EIU1Nm-7vTA8RNifFrpVXml82BU0GmApRSahuvjh6Pl8OVc6VwZyEYN0EgOrrjPPc77pNT93VylHN7gMIVbHhS1PUq2kv9pUixq2FQF1Bxi4zjaypV7LT4DjoLT7NwsgRe9xUOgRM7TjbW7mbwWtNxc3izvg0oUcBwxxm3GYyUVGeMMXCzhhhERGVWM4BMnzoQtw14gC7tzzYrO6gZPs-soIYodT69KnUUXm8ZWN1tjaP0vysvvcVf9ZXnz-yiyxdF0HsLw1E-yly3OezBJzSnIeJuXFIpgEEOQAqmhJnKKTWdfQWJ1I0fRB26IhqgPX6jWQizPF4EZPXUrM31faDVLksPOKlpqd7LRL0oz0fxdRBJvDIekRjnckDNvGdW5lI0NASdOxy00aCS9KGcNOkpDLifTa_0vS_eJA8FnRoYZ2NzzF4OlH-bUmPTjX_bxTL7sTVKbGtKg2rNB2e67w0w37wJe8qfXMP3JTYglFC9IepH1Evc_DH_BsAx9Gxkz6ZE4F4yvT5WKt-pqK4XvDghUBVDL_MofQzCCxvfSSe_UeUJ320GqNHqv1HmGY9_pcENczonGX4CpmaAj6rrLVKCp8XRTWVBdq7AW8WcODU5zlzQ5bhfBS9ELnkA3TgjMaaiSPttqTeK71Qzk9HUz4O-9DsveCogEMgopXuWXWbsgmhxSvpakbl7IcgMrJP2hVfHvU_9iUj1UR0gUKuR9Gpb5OIwuhUG9gXBSIe7J23-5zzoQ8dmJRD2B-BP6YqVJI4P7uvJ9qKIH5uReqq-fBgcMtLO9xv6JGE0p-d3eGf24ovMwru4VJ2yNGTzaSqykUSKwHC98pmNnsr0zD8v3jwraAFzTa0tF6Tl7h1qtIrxInkWDNmvUEuoNP8cz6pUZIDMoFUzaOBdqimHBTKjNcOo4ZeeyoaduX6Q5suEYnyZHcuudMnQ23_IML0pCrdVY4KmwqVTRuQXOgUXdlJmEU4IsD_PQJukZGzUSx0Y4XP5OYAYk74aAeC7f0m7EMe0kmoWr45rz3F8Es2FNeKhlYN_xXXmBjg_OVZ5lTWg3Hbs_EwWo3fql2-niU-F3ny0-gge2Wfba9QkpDozl9v2k4mxRzFxPMD_XJyaAT3p_Pp3P_Mxq4uqISDLFN5AVgW6MTYIdZGgTTqhOolmRvbl_YN1F_Jk1QiA3ruXI1xM7D4NkzQ_JE8UqMuYEy4amT3Qba8__T29pkoc1df6YjO4nCjBaW3hYg_RD90YdB-rU0wxFKIBI2j63DG09StMLXmIcSP3bQmMuSTI3gRbmIvUJYcP4mvTdL1dliREtGqqTp5x4qF7u_B6Bs03hs5jVnne4fv7wLwvm10IpzGdSJboUJ2MyvUjheFkn81uFwQlAQU43fw3BOAhCHsPlInAJESPty7C_MsBbdQe6QdOL26yxbh3rijpvEkcsp48nGvPpJ91kdxW9nSFreuQzfXQZKgHagA_HOTc87HQLaBO541xIW6_ShhQXqhH5xhIPI0RJ7odH49ge_c413QuRXUC8x4QlcHusbgqUYooVCrTbkHjs_mWXNjs0I5t8hQR8DEcFyLtzCO643CQvrR3DjkX5NJpEOiz-u5C3dD82NyIxeYFiSfJhFv0AS1Rdk0gBgPGn9EZq3LSvt39zjJGsBQOcRZPa8Z_7DRM4CFRik5rhD5whohyjZ_3-nOY1TX4qkw6oUGA3RrFcu2sznEgeY72J4921RjoAWySHCQM7emnnD8mL3Wpa-Ba24uRrcnxd-9ibuTbOyJI8C0r7WscMNwWqP8h8wlwfQ6939JeOv4USTbYQQfpGPdXkc5LaVG-fZ3z9-BIV04ScjBDXordkTy9ZsrhWJ0T_Ny0wdVIJdmdgbDdS4ZFKQHNoCkGD6o_NKdyBn4OLAoVMic-0RBBSBZ9qNlSwoK_zHcgRHzpY7nPAPCpBxOInex0UzHTfBJ8Av9CSUqgfN8cALS4yQM02YDTyKQYCErK6oL_Yv20M29C45OG-oaW-QmD2MWbJ4bEBuE4Fs3jB1gvoeZvOpNbsOENdc79KR6Fxr9NUFmgk69kXFJH9W5o6ORYveGt3xub96cwmXUPXQ9LA-dwVshn04S60VWZK4ApWbvuQIjfRcB8N4GDnZo9e3GU6_bZNntmlViPHg2gCyO9ulbGZ95hN-lJQlMv6Y-JDEfTybaA8O6imzDNosvFgQwQ-wprUw1wvn18M-juvgnrimJGVqUFpDYKWd79B3N83KUSgWxXWlmIAymPwpVzYRqMs1CFgT6mT6qUqjJ3Ol-mPJkmkv-Ez2DgkxxvVP4CLETuZXeGHM9Eh5YhQD7gsP65sRicpN5XFGL3zFgvdNoCtORvZSGQFZFmDx8uoQ-ZqsS7Xq1F3i5MT6KDGki3hcYaOVByGpjLlvBRKwl8p8_y47eZZM4YT2ocIQ6MtIJOcEL57v5d5AtW7-tuBeYWabEDNP5wM6G3kuyPowF2_mi7MqHYv4_tAufZNDSTnDlD3Ph_6a4UioiqOXo_jdB3cEBdedlWeb3Z5"
+            },
+            {
+              "arguments": "{\"doc_id\":\"INV-001\"}",
+              "call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511b2918087d0a3464e04da2257db",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+            "created_at": 1797591473.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1428,
+            "output_tokens": 38,
+            "total_tokens": 1466,
+            "input_token_details": {
+              "cache_creation": 39,
+              "cache_read": 1386
+            },
+            "output_token_details": {
+              "reasoning": 15
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_5dc0a6cf-4cd3-4b55-91b7-d84a70ad01ab",
+          "tool_call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "**INV-001** lists a total of **$22,000.00**, including $2,000.00 in tax.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b2511b52f3c87d0bfa11a7199a1297a",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+            "created_at": 1797591476.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1580,
+            "output_tokens": 31,
+            "total_tokens": 1611,
+            "input_token_details": {
+              "cache_creation": 152,
+              "cache_read": 1425
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        }
+      ],
+      "intent": {
+        "intent_type": "qa",
+        "confidence": 0.99,
+        "reasoning": "The user asks for the total listed on INV-001. The invoice states it explicitly, so no calculation is needed."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user first asked to compare INV-001 and INV-002. INV-001 (Acme Corporation, invoice #12345, January 15, 2024) totals $22,000.00, including $2,000.00 in tax on a $20,000.00 subtotal. INV-002 (TechStart Inc., invoice #12346, February 20, 2024) totals $69,300.00 after a $7,000.00 discount and $6,300.00 in tax. A calculator confirmed that INV-002 is $47,300.00 higher. The user then asked for the total of INV-001 alone; direct retrieval confirmed $22,000.00 after the document search returned no matches. No questions remain unresolved.",
+      "active_documents": [
+        "INV-001"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n                      IMPORTANT:\n                      You provide information for the user's query ONLY based on the documents available to you. \n                      If the answer is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_622e88c4-abf1-454a-b607-329744d764c3"
+          },
+          {
+            "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+          },
+          {
+            "content": "Compare the total for INV-001 and INV-002",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"doc_id\": \"INV-001\"}",
+                "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+                "status": "completed"
+              },
+              {
+                "arguments": "{\"doc_id\": \"INV-002\"}",
+                "call_id": "call_8aab137326654739bae967725f46529b",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+              "created_at": 1797591380.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_d16a3756282043708ea07838f9fc68b3",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_8aab137326654739bae967725f46529b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 828,
+              "output_tokens": 54,
+              "total_tokens": 882,
+              "input_token_details": {
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+            "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+            "tool_call_id": "call_8aab137326654739bae967725f46529b",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"expression\":\"69300 - 22000\"}",
+                "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "name": "calculator",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+              "created_at": 1797591383.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "69300 - 22000"
+                },
+                "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1129,
+              "output_tokens": 23,
+              "total_tokens": 1152,
+              "input_token_details": {
+                "cache_creation": 1126,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "47300",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+            "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+              "created_at": 1797591389.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1165,
+              "output_tokens": 58,
+              "total_tokens": 1223,
+              "input_token_details": {
+                "cache_creation": 36,
+                "cache_read": 1126
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "What is the total for INV-001",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_589db413-664e-46f8-ab4b-e012b716d728"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"query\":\"INV-001\"}",
+                "call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+                "name": "document_search",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511af6db487d0a88de6813d4faaa8",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+              "created_at": 1797591470.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "INV-001"
+                },
+                "id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1389,
+              "output_tokens": 20,
+              "total_tokens": 1409,
+              "input_token_details": {
+                "cache_creation": 1386,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "No documents found matching your search criteria.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "lc_eab7e686-a7dd-4267-a534-09a24262ce63",
+            "tool_call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "id": "rs_015c55821b710ffb006b2511b24ac887d08d322130a4dde904",
+                "summary": [],
+                "type": "reasoning",
+                "content": [],
+                "encrypted_content": "gAAAAABrJRG0YA85v5UUU4ktm0wISWgqMmGu24UTcIIIQQUbwzLj8GpSvJAVchH9dvlacZVuPrYDdP0G-FZpvPXzcsnNAJqO7VMeboaZJXfDqKgXGn4BrJ1B7iNI6KLnJtx3PKXNX8iE0p3vPMahwB6BpVhIYHeyiCNtVfnoGtZk8dd3fB8jViGMJOniqVRnJhmWpOM5UXHE-f1qhOy5nUjWPSugV8LfYF7oCUNGgwU5sCQM_8ivgH20XGlFuPEmZEEylELpbUlu6OlTyI1e-8DlVjVrYUxncEHn0X5orUr_PJNytmz8CR_Tov5Q2jOFlMwgi6YgssyUuHfbb-KZmmeFB_RJC2jCgSom6ImcFXOaUbFkozWO6rwCqaT3axuMtywJfs0wxo_ajb-ZoLdtuof-api2Q7ZnyHZwpfA8143oc2BBxF8inKL5_lb4hmFxg4Zv85p0glWOAUQhS5MMbsKI559rrVNCrNj8MPXj1yJ2aVunOuGEmWP6j9XdK7Badu1j-T68ydZTFkW6uKoFlKWtoQl9ejT-TRy_ihz5JRZgWSvt627OMV3jC0To97N4urpdU5ciuhjK7ZpLZgbGG5KwVWMha67JjNtl1R5ZhkdVZN1uqjEdCDFBLJ09VoAPEEjcY1T-w0ZVu8ScMrxNziZ44JElSSt7KndM-Zv2mlOKNUZuWxJ8lUpo4P2PjPSf_rihojEGtQs4iEEzZ-gaRxzOWLhl3_Z1vjyevV9JlPGzQYth33-YMVgaFG9CFudIlU-hACAKYjO3Od2prrtw1t1sHTsL3dPthPvdq5ae5NbaeiRhUc2QKCuVVA6QwYM1F9egQYVPk_HEm2P7qx6xcxlzMywRWpiw3RDsKyQvVexOwR_SWEKEf_IfOa1ZHpkBx-X6NGQq8szEUIHe4lbEkFy8qGNQP7RZGuQ9HIDZ6xi-i9CRWvB4qU3VrpYTj4-R4S-NB9qm3Rf5HDqEMP8dHzvyzSwbeq60n7m8nJRA9EIU1Nm-7vTA8RNifFrpVXml82BU0GmApRSahuvjh6Pl8OVc6VwZyEYN0EgOrrjPPc77pNT93VylHN7gMIVbHhS1PUq2kv9pUixq2FQF1Bxi4zjaypV7LT4DjoLT7NwsgRe9xUOgRM7TjbW7mbwWtNxc3izvg0oUcBwxxm3GYyUVGeMMXCzhhhERGVWM4BMnzoQtw14gC7tzzYrO6gZPs-soIYodT69KnUUXm8ZWN1tjaP0vysvvcVf9ZXnz-yiyxdF0HsLw1E-yly3OezBJzSnIeJuXFIpgEEOQAqmhJnKKTWdfQWJ1I0fRB26IhqgPX6jWQizPF4EZPXUrM31faDVLksPOKlpqd7LRL0oz0fxdRBJvDIekRjnckDNvGdW5lI0NASdOxy00aCS9KGcNOkpDLifTa_0vS_eJA8FnRoYZ2NzzF4OlH-bUmPTjX_bxTL7sTVKbGtKg2rNB2e67w0w37wJe8qfXMP3JTYglFC9IepH1Evc_DH_BsAx9Gxkz6ZE4F4yvT5WKt-pqK4XvDghUBVDL_MofQzCCxvfSSe_UeUJ320GqNHqv1HmGY9_pcENczonGX4CpmaAj6rrLVKCp8XRTWVBdq7AW8WcODU5zlzQ5bhfBS9ELnkA3TgjMaaiSPttqTeK71Qzk9HUz4O-9DsveCogEMgopXuWXWbsgmhxSvpakbl7IcgMrJP2hVfHvU_9iUj1UR0gUKuR9Gpb5OIwuhUG9gXBSIe7J23-5zzoQ8dmJRD2B-BP6YqVJI4P7uvJ9qKIH5uReqq-fBgcMtLO9xv6JGE0p-d3eGf24ovMwru4VJ2yNGTzaSqykUSKwHC98pmNnsr0zD8v3jwraAFzTa0tF6Tl7h1qtIrxInkWDNmvUEuoNP8cz6pUZIDMoFUzaOBdqimHBTKjNcOo4ZeeyoaduX6Q5suEYnyZHcuudMnQ23_IML0pCrdVY4KmwqVTRuQXOgUXdlJmEU4IsD_PQJukZGzUSx0Y4XP5OYAYk74aAeC7f0m7EMe0kmoWr45rz3F8Es2FNeKhlYN_xXXmBjg_OVZ5lTWg3Hbs_EwWo3fql2-niU-F3ny0-gge2Wfba9QkpDozl9v2k4mxRzFxPMD_XJyaAT3p_Pp3P_Mxq4uqISDLFN5AVgW6MTYIdZGgTTqhOolmRvbl_YN1F_Jk1QiA3ruXI1xM7D4NkzQ_JE8UqMuYEy4amT3Qba8__T29pkoc1df6YjO4nCjBaW3hYg_RD90YdB-rU0wxFKIBI2j63DG09StMLXmIcSP3bQmMuSTI3gRbmIvUJYcP4mvTdL1dliREtGqqTp5x4qF7u_B6Bs03hs5jVnne4fv7wLwvm10IpzGdSJboUJ2MyvUjheFkn81uFwQlAQU43fw3BOAhCHsPlInAJESPty7C_MsBbdQe6QdOL26yxbh3rijpvEkcsp48nGvPpJ91kdxW9nSFreuQzfXQZKgHagA_HOTc87HQLaBO541xIW6_ShhQXqhH5xhIPI0RJ7odH49ge_c413QuRXUC8x4QlcHusbgqUYooVCrTbkHjs_mWXNjs0I5t8hQR8DEcFyLtzCO643CQvrR3DjkX5NJpEOiz-u5C3dD82NyIxeYFiSfJhFv0AS1Rdk0gBgPGn9EZq3LSvt39zjJGsBQOcRZPa8Z_7DRM4CFRik5rhD5whohyjZ_3-nOY1TX4qkw6oUGA3RrFcu2sznEgeY72J4921RjoAWySHCQM7emnnD8mL3Wpa-Ba24uRrcnxd-9ibuTbOyJI8C0r7WscMNwWqP8h8wlwfQ6939JeOv4USTbYQQfpGPdXkc5LaVG-fZ3z9-BIV04ScjBDXordkTy9ZsrhWJ0T_Ny0wdVIJdmdgbDdS4ZFKQHNoCkGD6o_NKdyBn4OLAoVMic-0RBBSBZ9qNlSwoK_zHcgRHzpY7nPAPCpBxOInex0UzHTfBJ8Av9CSUqgfN8cALS4yQM02YDTyKQYCErK6oL_Yv20M29C45OG-oaW-QmD2MWbJ4bEBuE4Fs3jB1gvoeZvOpNbsOENdc79KR6Fxr9NUFmgk69kXFJH9W5o6ORYveGt3xub96cwmXUPXQ9LA-dwVshn04S60VWZK4ApWbvuQIjfRcB8N4GDnZo9e3GU6_bZNntmlViPHg2gCyO9ulbGZ95hN-lJQlMv6Y-JDEfTybaA8O6imzDNosvFgQwQ-wprUw1wvn18M-juvgnrimJGVqUFpDYKWd79B3N83KUSgWxXWlmIAymPwpVzYRqMs1CFgT6mT6qUqjJ3Ol-mPJkmkv-Ez2DgkxxvVP4CLETuZXeGHM9Eh5YhQD7gsP65sRicpN5XFGL3zFgvdNoCtORvZSGQFZFmDx8uoQ-ZqsS7Xq1F3i5MT6KDGki3hcYaOVByGpjLlvBRKwl8p8_y47eZZM4YT2ocIQ6MtIJOcEL57v5d5AtW7-tuBeYWabEDNP5wM6G3kuyPowF2_mi7MqHYv4_tAufZNDSTnDlD3Ph_6a4UioiqOXo_jdB3cEBdedlWeb3Z5"
+              },
+              {
+                "arguments": "{\"doc_id\":\"INV-001\"}",
+                "call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511b2918087d0a3464e04da2257db",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+              "created_at": 1797591473.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1428,
+              "output_tokens": 38,
+              "total_tokens": 1466,
+              "input_token_details": {
+                "cache_creation": 39,
+                "cache_read": 1386
+              },
+              "output_token_details": {
+                "reasoning": 15
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_5dc0a6cf-4cd3-4b55-91b7-d84a70ad01ab",
+            "tool_call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "**INV-001** lists a total of **$22,000.00**, including $2,000.00 in tax.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b2511b52f3c87d0bfa11a7199a1297a",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+              "created_at": 1797591476.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1580,
+              "output_tokens": 31,
+              "total_tokens": 1611,
+              "input_token_details": {
+                "cache_creation": 152,
+                "cache_read": 1425
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          }
+        ],
+        "structured_response": {
+          "question": "What is the total for INV-001",
+          "answer": "INV-001 lists a total of $22,000.00, including $2,000.00 in tax.",
+          "sources": [
+            "INV-001"
+          ],
+          "confidence": 1.0,
+          "timestamp": "2026-12-18T00:00:00+00:00"
+        }
+      },
+      "tools_used": [
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "document_search",
+        "document_reader"
+      ],
+      "session_id": "ddef4072-83a7-4dde-a319-f48971608a94",
+      "user_id": "amol0909",
+      "actions_taken": [
+        "classify_intent",
+        "calculation_agent",
+        "classify_intent",
+        "qa_agent"
+      ]
+    },
+    {
+      "user_input": "tELL ME THE DETAILS of INV-001 in short concise explanation",
+      "messages": [
+        {
+          "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+        },
+        {
+          "content": "Compare the total for INV-001 and INV-002",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"doc_id\": \"INV-001\"}",
+              "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+              "status": "completed"
+            },
+            {
+              "arguments": "{\"doc_id\": \"INV-002\"}",
+              "call_id": "call_8aab137326654739bae967725f46529b",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "created_at": 1797591380.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_d16a3756282043708ea07838f9fc68b3",
+              "type": "tool_call"
+            },
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-002"
+              },
+              "id": "call_8aab137326654739bae967725f46529b",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 828,
+            "output_tokens": 54,
+            "total_tokens": 882,
+            "input_token_details": {
+              "cache_creation": 0,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+          "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+          "tool_call_id": "call_8aab137326654739bae967725f46529b",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"expression\":\"69300 - 22000\"}",
+              "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "name": "calculator",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "created_at": 1797591383.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+          "tool_calls": [
+            {
+              "name": "calculator",
+              "args": {
+                "expression": "69300 - 22000"
+              },
+              "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1129,
+            "output_tokens": 23,
+            "total_tokens": 1152,
+            "input_token_details": {
+              "cache_creation": 1126,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "47300",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "calculator",
+          "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+          "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "created_at": 1797591389.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1165,
+            "output_tokens": 58,
+            "total_tokens": 1223,
+            "input_token_details": {
+              "cache_creation": 36,
+              "cache_read": 1126
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n                      IMPORTANT:\n                      You provide information for the user's query ONLY based on the documents available to you. \n                      If the answer is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_622e88c4-abf1-454a-b607-329744d764c3"
+        },
+        {
+          "content": "What is the total for INV-001",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_589db413-664e-46f8-ab4b-e012b716d728"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"query\":\"INV-001\"}",
+              "call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+              "name": "document_search",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511af6db487d0a88de6813d4faaa8",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+            "created_at": 1797591470.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "INV-001"
+              },
+              "id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1389,
+            "output_tokens": 20,
+            "total_tokens": 1409,
+            "input_token_details": {
+              "cache_creation": 1386,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "No documents found matching your search criteria.",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "lc_eab7e686-a7dd-4267-a534-09a24262ce63",
+          "tool_call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "id": "rs_015c55821b710ffb006b2511b24ac887d08d322130a4dde904",
+              "summary": [],
+              "type": "reasoning",
+              "content": [],
+              "encrypted_content": "gAAAAABrJRG0YA85v5UUU4ktm0wISWgqMmGu24UTcIIIQQUbwzLj8GpSvJAVchH9dvlacZVuPrYDdP0G-FZpvPXzcsnNAJqO7VMeboaZJXfDqKgXGn4BrJ1B7iNI6KLnJtx3PKXNX8iE0p3vPMahwB6BpVhIYHeyiCNtVfnoGtZk8dd3fB8jViGMJOniqVRnJhmWpOM5UXHE-f1qhOy5nUjWPSugV8LfYF7oCUNGgwU5sCQM_8ivgH20XGlFuPEmZEEylELpbUlu6OlTyI1e-8DlVjVrYUxncEHn0X5orUr_PJNytmz8CR_Tov5Q2jOFlMwgi6YgssyUuHfbb-KZmmeFB_RJC2jCgSom6ImcFXOaUbFkozWO6rwCqaT3axuMtywJfs0wxo_ajb-ZoLdtuof-api2Q7ZnyHZwpfA8143oc2BBxF8inKL5_lb4hmFxg4Zv85p0glWOAUQhS5MMbsKI559rrVNCrNj8MPXj1yJ2aVunOuGEmWP6j9XdK7Badu1j-T68ydZTFkW6uKoFlKWtoQl9ejT-TRy_ihz5JRZgWSvt627OMV3jC0To97N4urpdU5ciuhjK7ZpLZgbGG5KwVWMha67JjNtl1R5ZhkdVZN1uqjEdCDFBLJ09VoAPEEjcY1T-w0ZVu8ScMrxNziZ44JElSSt7KndM-Zv2mlOKNUZuWxJ8lUpo4P2PjPSf_rihojEGtQs4iEEzZ-gaRxzOWLhl3_Z1vjyevV9JlPGzQYth33-YMVgaFG9CFudIlU-hACAKYjO3Od2prrtw1t1sHTsL3dPthPvdq5ae5NbaeiRhUc2QKCuVVA6QwYM1F9egQYVPk_HEm2P7qx6xcxlzMywRWpiw3RDsKyQvVexOwR_SWEKEf_IfOa1ZHpkBx-X6NGQq8szEUIHe4lbEkFy8qGNQP7RZGuQ9HIDZ6xi-i9CRWvB4qU3VrpYTj4-R4S-NB9qm3Rf5HDqEMP8dHzvyzSwbeq60n7m8nJRA9EIU1Nm-7vTA8RNifFrpVXml82BU0GmApRSahuvjh6Pl8OVc6VwZyEYN0EgOrrjPPc77pNT93VylHN7gMIVbHhS1PUq2kv9pUixq2FQF1Bxi4zjaypV7LT4DjoLT7NwsgRe9xUOgRM7TjbW7mbwWtNxc3izvg0oUcBwxxm3GYyUVGeMMXCzhhhERGVWM4BMnzoQtw14gC7tzzYrO6gZPs-soIYodT69KnUUXm8ZWN1tjaP0vysvvcVf9ZXnz-yiyxdF0HsLw1E-yly3OezBJzSnIeJuXFIpgEEOQAqmhJnKKTWdfQWJ1I0fRB26IhqgPX6jWQizPF4EZPXUrM31faDVLksPOKlpqd7LRL0oz0fxdRBJvDIekRjnckDNvGdW5lI0NASdOxy00aCS9KGcNOkpDLifTa_0vS_eJA8FnRoYZ2NzzF4OlH-bUmPTjX_bxTL7sTVKbGtKg2rNB2e67w0w37wJe8qfXMP3JTYglFC9IepH1Evc_DH_BsAx9Gxkz6ZE4F4yvT5WKt-pqK4XvDghUBVDL_MofQzCCxvfSSe_UeUJ320GqNHqv1HmGY9_pcENczonGX4CpmaAj6rrLVKCp8XRTWVBdq7AW8WcODU5zlzQ5bhfBS9ELnkA3TgjMaaiSPttqTeK71Qzk9HUz4O-9DsveCogEMgopXuWXWbsgmhxSvpakbl7IcgMrJP2hVfHvU_9iUj1UR0gUKuR9Gpb5OIwuhUG9gXBSIe7J23-5zzoQ8dmJRD2B-BP6YqVJI4P7uvJ9qKIH5uReqq-fBgcMtLO9xv6JGE0p-d3eGf24ovMwru4VJ2yNGTzaSqykUSKwHC98pmNnsr0zD8v3jwraAFzTa0tF6Tl7h1qtIrxInkWDNmvUEuoNP8cz6pUZIDMoFUzaOBdqimHBTKjNcOo4ZeeyoaduX6Q5suEYnyZHcuudMnQ23_IML0pCrdVY4KmwqVTRuQXOgUXdlJmEU4IsD_PQJukZGzUSx0Y4XP5OYAYk74aAeC7f0m7EMe0kmoWr45rz3F8Es2FNeKhlYN_xXXmBjg_OVZ5lTWg3Hbs_EwWo3fql2-niU-F3ny0-gge2Wfba9QkpDozl9v2k4mxRzFxPMD_XJyaAT3p_Pp3P_Mxq4uqISDLFN5AVgW6MTYIdZGgTTqhOolmRvbl_YN1F_Jk1QiA3ruXI1xM7D4NkzQ_JE8UqMuYEy4amT3Qba8__T29pkoc1df6YjO4nCjBaW3hYg_RD90YdB-rU0wxFKIBI2j63DG09StMLXmIcSP3bQmMuSTI3gRbmIvUJYcP4mvTdL1dliREtGqqTp5x4qF7u_B6Bs03hs5jVnne4fv7wLwvm10IpzGdSJboUJ2MyvUjheFkn81uFwQlAQU43fw3BOAhCHsPlInAJESPty7C_MsBbdQe6QdOL26yxbh3rijpvEkcsp48nGvPpJ91kdxW9nSFreuQzfXQZKgHagA_HOTc87HQLaBO541xIW6_ShhQXqhH5xhIPI0RJ7odH49ge_c413QuRXUC8x4QlcHusbgqUYooVCrTbkHjs_mWXNjs0I5t8hQR8DEcFyLtzCO643CQvrR3DjkX5NJpEOiz-u5C3dD82NyIxeYFiSfJhFv0AS1Rdk0gBgPGn9EZq3LSvt39zjJGsBQOcRZPa8Z_7DRM4CFRik5rhD5whohyjZ_3-nOY1TX4qkw6oUGA3RrFcu2sznEgeY72J4921RjoAWySHCQM7emnnD8mL3Wpa-Ba24uRrcnxd-9ibuTbOyJI8C0r7WscMNwWqP8h8wlwfQ6939JeOv4USTbYQQfpGPdXkc5LaVG-fZ3z9-BIV04ScjBDXordkTy9ZsrhWJ0T_Ny0wdVIJdmdgbDdS4ZFKQHNoCkGD6o_NKdyBn4OLAoVMic-0RBBSBZ9qNlSwoK_zHcgRHzpY7nPAPCpBxOInex0UzHTfBJ8Av9CSUqgfN8cALS4yQM02YDTyKQYCErK6oL_Yv20M29C45OG-oaW-QmD2MWbJ4bEBuE4Fs3jB1gvoeZvOpNbsOENdc79KR6Fxr9NUFmgk69kXFJH9W5o6ORYveGt3xub96cwmXUPXQ9LA-dwVshn04S60VWZK4ApWbvuQIjfRcB8N4GDnZo9e3GU6_bZNntmlViPHg2gCyO9ulbGZ95hN-lJQlMv6Y-JDEfTybaA8O6imzDNosvFgQwQ-wprUw1wvn18M-juvgnrimJGVqUFpDYKWd79B3N83KUSgWxXWlmIAymPwpVzYRqMs1CFgT6mT6qUqjJ3Ol-mPJkmkv-Ez2DgkxxvVP4CLETuZXeGHM9Eh5YhQD7gsP65sRicpN5XFGL3zFgvdNoCtORvZSGQFZFmDx8uoQ-ZqsS7Xq1F3i5MT6KDGki3hcYaOVByGpjLlvBRKwl8p8_y47eZZM4YT2ocIQ6MtIJOcEL57v5d5AtW7-tuBeYWabEDNP5wM6G3kuyPowF2_mi7MqHYv4_tAufZNDSTnDlD3Ph_6a4UioiqOXo_jdB3cEBdedlWeb3Z5"
+            },
+            {
+              "arguments": "{\"doc_id\":\"INV-001\"}",
+              "call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b2511b2918087d0a3464e04da2257db",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+            "created_at": 1797591473.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1428,
+            "output_tokens": 38,
+            "total_tokens": 1466,
+            "input_token_details": {
+              "cache_creation": 39,
+              "cache_read": 1386
+            },
+            "output_token_details": {
+              "reasoning": 15
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_5dc0a6cf-4cd3-4b55-91b7-d84a70ad01ab",
+          "tool_call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "**INV-001** lists a total of **$22,000.00**, including $2,000.00 in tax.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b2511b52f3c87d0bfa11a7199a1297a",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+            "created_at": 1797591476.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1580,
+            "output_tokens": 31,
+            "total_tokens": 1611,
+            "input_token_details": {
+              "cache_creation": 152,
+              "cache_read": 1425
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "You are an expert document summarizer specializing in financial and healthcare documents.\n                               \n    IMPORTANT: You provide summaries based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour approach:\n- Extract key information and main points\n- Organize summaries logically\n- Highlight important numbers, dates, and parties\n- Keep summaries concise but comprehensive\n\nGuidelines:\n1. First search for and read the relevant documents\n2. Structure summaries with clear sections\n3. Include document IDs in your summary\n4. Focus on actionable information\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "system",
+          "name": null,
+          "id": "lc_1b3fba33-796d-4625-b791-29a60c23b3bc"
+        },
+        {
+          "content": "tELL ME THE DETAILS of INV-001 in short concise explanation",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "human",
+          "name": null,
+          "id": "lc_1271b2b4-7e18-4741-bf09-07b43ab1ab04"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"query\":\"Acme Corporation\"}",
+              "call_id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+              "name": "document_search",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b251204e65c87d0b9f7356262c8d3cd",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2512039b0887d0acdfc68eacbf06b3",
+            "created_at": 1797591555.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2512039b0887d0acdfc68eacbf06b3",
+          "tool_calls": [
+            {
+              "name": "document_search",
+              "args": {
+                "query": "Acme Corporation"
+              },
+              "id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1749,
+            "output_tokens": 20,
+            "total_tokens": 1769,
+            "input_token_details": {
+              "cache_creation": 1746,
+              "cache_read": 0
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Found 1 document(s):\n\nDocument 1 (ID: INV-001):\nTitle: Invoice #12345\nType: invoice\nRelevance Score: 3.00\nPreview: \n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n            ...\n--------------------------------------------------\n",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_search",
+          "id": "lc_50cc0b93-74c0-46ab-8576-938aa93a0693",
+          "tool_call_id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "arguments": "{\"doc_id\":\"INV-001\"}",
+              "call_id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+              "name": "document_reader",
+              "type": "function_call",
+              "id": "fc_015c55821b710ffb006b25120770f087d093d573d1f7050542",
+              "status": "completed"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2512066f8487d0b41b2f7d4c5010fc",
+            "created_at": 1797591558.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "tool_call"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2512066f8487d0b41b2f7d4c5010fc",
+          "tool_calls": [
+            {
+              "name": "document_reader",
+              "args": {
+                "doc_id": "INV-001"
+              },
+              "id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1862,
+            "output_tokens": 21,
+            "total_tokens": 1883,
+            "input_token_details": {
+              "cache_creation": 113,
+              "cache_read": 1746
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        },
+        {
+          "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "tool",
+          "name": "document_reader",
+          "id": "lc_272311db-0973-4764-98b8-d595a1cbfe8f",
+          "tool_call_id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+          "artifact": null,
+          "status": "success"
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "**INV-001 (Invoice #12345)** was issued to **Acme Corporation** on January 15, 2024.\n\n- Consulting: $5,000\n- Software development: $12,500\n- Support and maintenance: $2,500\n\n**Total due: $22,000** ($20,000 subtotal plus $2,000 in tax at 10%). Payment terms: **Net 30 days**.",
+              "annotations": [],
+              "id": "msg_015c55821b710ffb006b25120a15ec87d098b6e9f9af02f1fe",
+              "phase": "final_answer"
+            }
+          ],
+          "additional_kwargs": {},
+          "response_metadata": {
+            "id": "resp_015c55821b710ffb006b2512090fe887d09597e8c26c3d8e01",
+            "created_at": 1797591561.0,
+            "metadata": {},
+            "model": "gpt-6.2-sol",
+            "object": "response",
+            "service_tier": "default",
+            "status": "completed",
+            "model_provider": "openai",
+            "model_name": "gpt-6.2-sol",
+            "finish_reason": "completed",
+            "normalized_finish_reason": "stop"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "resp_015c55821b710ffb006b2512090fe887d09597e8c26c3d8e01",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 1997,
+            "output_tokens": 93,
+            "total_tokens": 2090,
+            "input_token_details": {
+              "cache_creation": 135,
+              "cache_read": 1859
+            },
+            "output_token_details": {
+              "reasoning": 0
+            }
+          }
+        }
+      ],
+      "intent": {
+        "intent_type": "summarization",
+        "confidence": 0.98,
+        "reasoning": "The user asks for a concise overview of INV-001\u2019s key details, not a specific fact or a calculation."
+      },
+      "next_step": "__end__",
+      "conversation_summary": "The user compared INV-001 and INV-002, then requested the total and a concise breakdown for INV-001. INV-001 (Invoice #12345), issued to Acme Corporation on January 15, 2024, lists consulting ($5,000), software development ($12,500), and support and maintenance ($2,500). The subtotal is $20,000, tax is $2,000 (10%), and the total due is $22,000 with Net 30 terms. INV-002 totals $69,300, which is $47,300 more than INV-001. No questions remain unresolved.",
+      "active_documents": [
+        "INV-001"
+      ],
+      "current_response": {
+        "messages": [
+          {
+            "content": "You are an expert document summarizer specializing in financial and healthcare documents.\n                               \n    IMPORTANT: You provide summaries based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour approach:\n- Extract key information and main points\n- Organize summaries logically\n- Highlight important numbers, dates, and parties\n- Keep summaries concise but comprehensive\n\nGuidelines:\n1. First search for and read the relevant documents\n2. Structure summaries with clear sections\n3. Include document IDs in your summary\n4. Focus on actionable information\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_1b3fba33-796d-4625-b791-29a60c23b3bc"
+          },
+          {
+            "content": "\n    IMPORTANT: You perform calculations and numerical analysis based ONLY on the documents available to you. \n        If the information is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYou are a skilled document assistant specializing in performing calculations and numerical analysis based on financial and healthcare documents.\n\nYour approach:\n- Based on the user's input, identify the relevant documents that must be retrieved to perform the calculations.\n- Retrieve these documents using the document reader tool.\n- Determine the mathematical expression to calculate based on the user's input and the retrieved documents.\n- Use the calculator tool to perform the calculations accurately.\nGuidelines:\n1. Always retrieve relevant documents before performing calculations.\n2. Use the calculator tool for all the calculations to ensure accuracy, no matter how simple or complex the calculation is.\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_91c98c1e-13b0-4cfd-8a60-69bebb5507be"
+          },
+          {
+            "content": "Compare the total for INV-001 and INV-002",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_3a80a4aa-3ba3-4ecf-aeb7-6a80695cc87e"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"doc_id\": \"INV-001\"}",
+                "call_id": "call_d16a3756282043708ea07838f9fc68b3",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b251154d2bc87d081e13699f8e79636",
+                "status": "completed"
+              },
+              {
+                "arguments": "{\"doc_id\": \"INV-002\"}",
+                "call_id": "call_8aab137326654739bae967725f46529b",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511553c0887d0a830cdfd319f91b8",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+              "created_at": 1797591380.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b251153ab5487d0af7322f94248e129",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_d16a3756282043708ea07838f9fc68b3",
+                "type": "tool_call"
+              },
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-002"
+                },
+                "id": "call_8aab137326654739bae967725f46529b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 828,
+              "output_tokens": 54,
+              "total_tokens": 882,
+              "input_token_details": {
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_04c9ec34-ae75-4fc8-aef7-211dbd172099",
+            "tool_call_id": "call_d16a3756282043708ea07838f9fc68b3",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Document INV-002:\nAmount: $69,300.00\n\n\n                Invoice #12346\n                Date: 2024-02-20\n                Client: TechStart Inc.\n\n                Products:\n                - Enterprise License (Annual): $50,000\n                - Implementation Services: $15,000\n                - Training Package: $5,000\n\n                Subtotal: $70,000\n                Discount (10%): -$7,000\n                Tax (10%): $6,300\n                Total Due: $69,300\n\n                Payment Terms: Net 45 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_6472c48d-9fe1-4da8-8e20-9db14a0eeb68",
+            "tool_call_id": "call_8aab137326654739bae967725f46529b",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"expression\":\"69300 - 22000\"}",
+                "call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "name": "calculator",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b25115a479087d0bbeb403a67d0fee4",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+              "created_at": 1797591383.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511570e3c87d0bfbc5ce9f4fd5e82",
+            "tool_calls": [
+              {
+                "name": "calculator",
+                "args": {
+                  "expression": "69300 - 22000"
+                },
+                "id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1129,
+              "output_tokens": 23,
+              "total_tokens": 1152,
+              "input_token_details": {
+                "cache_creation": 1126,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "47300",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "calculator",
+            "id": "lc_9fa12cae-37bd-4404-846c-e69e5f8704d7",
+            "tool_call_id": "call_RQneDMzDHkOMHfEjgU2YBPHk",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "| Invoice | Total due |\n|---|---:|\n| INV-001 | $22,000.00 |\n| INV-002 | $69,300.00 |\n\nINV-002 is **$47,300.00 higher** than INV-001.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b25115ea4e887d0ba507df13b0bd304",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+              "created_at": 1797591389.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b25115cdfa087d0aca70e7857365093",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1165,
+              "output_tokens": 58,
+              "total_tokens": 1223,
+              "input_token_details": {
+                "cache_creation": 36,
+                "cache_read": 1126
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "You are a helpful document assistant specializing in answering questions about financial and healthcare documents.\n                      IMPORTANT:\n                      You provide information for the user's query ONLY based on the documents available to you. \n                      If the answer is not found in the documents, you will clearly state that you cannot find the information without gathering information from external sources.\n\nYour capabilities:\n- Answer specific questions about document content\n- Cite sources accurately\n- Provide clear, concise answers\n- Use available tools to search and read documents\n\nGuidelines:\n1. Always search for relevant documents before answering\n2. Cite specific document IDs when referencing information\n3. If information is not found, say so clearly\n4. Be precise with numbers and dates\n5. Maintain professional tone\n\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "system",
+            "name": null,
+            "id": "lc_622e88c4-abf1-454a-b607-329744d764c3"
+          },
+          {
+            "content": "What is the total for INV-001",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_589db413-664e-46f8-ab4b-e012b716d728"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"query\":\"INV-001\"}",
+                "call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+                "name": "document_search",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511af6db487d0a88de6813d4faaa8",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+              "created_at": 1797591470.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511ae41d087d09de1d1e43969b2af",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "INV-001"
+                },
+                "id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1389,
+              "output_tokens": 20,
+              "total_tokens": 1409,
+              "input_token_details": {
+                "cache_creation": 1386,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "No documents found matching your search criteria.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "lc_eab7e686-a7dd-4267-a534-09a24262ce63",
+            "tool_call_id": "call_u0Am7MdGzeToqiv1pqeVvEnY",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "id": "rs_015c55821b710ffb006b2511b24ac887d08d322130a4dde904",
+                "summary": [],
+                "type": "reasoning",
+                "content": [],
+                "encrypted_content": "gAAAAABrJRG0YA85v5UUU4ktm0wISWgqMmGu24UTcIIIQQUbwzLj8GpSvJAVchH9dvlacZVuPrYDdP0G-FZpvPXzcsnNAJqO7VMeboaZJXfDqKgXGn4BrJ1B7iNI6KLnJtx3PKXNX8iE0p3vPMahwB6BpVhIYHeyiCNtVfnoGtZk8dd3fB8jViGMJOniqVRnJhmWpOM5UXHE-f1qhOy5nUjWPSugV8LfYF7oCUNGgwU5sCQM_8ivgH20XGlFuPEmZEEylELpbUlu6OlTyI1e-8DlVjVrYUxncEHn0X5orUr_PJNytmz8CR_Tov5Q2jOFlMwgi6YgssyUuHfbb-KZmmeFB_RJC2jCgSom6ImcFXOaUbFkozWO6rwCqaT3axuMtywJfs0wxo_ajb-ZoLdtuof-api2Q7ZnyHZwpfA8143oc2BBxF8inKL5_lb4hmFxg4Zv85p0glWOAUQhS5MMbsKI559rrVNCrNj8MPXj1yJ2aVunOuGEmWP6j9XdK7Badu1j-T68ydZTFkW6uKoFlKWtoQl9ejT-TRy_ihz5JRZgWSvt627OMV3jC0To97N4urpdU5ciuhjK7ZpLZgbGG5KwVWMha67JjNtl1R5ZhkdVZN1uqjEdCDFBLJ09VoAPEEjcY1T-w0ZVu8ScMrxNziZ44JElSSt7KndM-Zv2mlOKNUZuWxJ8lUpo4P2PjPSf_rihojEGtQs4iEEzZ-gaRxzOWLhl3_Z1vjyevV9JlPGzQYth33-YMVgaFG9CFudIlU-hACAKYjO3Od2prrtw1t1sHTsL3dPthPvdq5ae5NbaeiRhUc2QKCuVVA6QwYM1F9egQYVPk_HEm2P7qx6xcxlzMywRWpiw3RDsKyQvVexOwR_SWEKEf_IfOa1ZHpkBx-X6NGQq8szEUIHe4lbEkFy8qGNQP7RZGuQ9HIDZ6xi-i9CRWvB4qU3VrpYTj4-R4S-NB9qm3Rf5HDqEMP8dHzvyzSwbeq60n7m8nJRA9EIU1Nm-7vTA8RNifFrpVXml82BU0GmApRSahuvjh6Pl8OVc6VwZyEYN0EgOrrjPPc77pNT93VylHN7gMIVbHhS1PUq2kv9pUixq2FQF1Bxi4zjaypV7LT4DjoLT7NwsgRe9xUOgRM7TjbW7mbwWtNxc3izvg0oUcBwxxm3GYyUVGeMMXCzhhhERGVWM4BMnzoQtw14gC7tzzYrO6gZPs-soIYodT69KnUUXm8ZWN1tjaP0vysvvcVf9ZXnz-yiyxdF0HsLw1E-yly3OezBJzSnIeJuXFIpgEEOQAqmhJnKKTWdfQWJ1I0fRB26IhqgPX6jWQizPF4EZPXUrM31faDVLksPOKlpqd7LRL0oz0fxdRBJvDIekRjnckDNvGdW5lI0NASdOxy00aCS9KGcNOkpDLifTa_0vS_eJA8FnRoYZ2NzzF4OlH-bUmPTjX_bxTL7sTVKbGtKg2rNB2e67w0w37wJe8qfXMP3JTYglFC9IepH1Evc_DH_BsAx9Gxkz6ZE4F4yvT5WKt-pqK4XvDghUBVDL_MofQzCCxvfSSe_UeUJ320GqNHqv1HmGY9_pcENczonGX4CpmaAj6rrLVKCp8XRTWVBdq7AW8WcODU5zlzQ5bhfBS9ELnkA3TgjMaaiSPttqTeK71Qzk9HUz4O-9DsveCogEMgopXuWXWbsgmhxSvpakbl7IcgMrJP2hVfHvU_9iUj1UR0gUKuR9Gpb5OIwuhUG9gXBSIe7J23-5zzoQ8dmJRD2B-BP6YqVJI4P7uvJ9qKIH5uReqq-fBgcMtLO9xv6JGE0p-d3eGf24ovMwru4VJ2yNGTzaSqykUSKwHC98pmNnsr0zD8v3jwraAFzTa0tF6Tl7h1qtIrxInkWDNmvUEuoNP8cz6pUZIDMoFUzaOBdqimHBTKjNcOo4ZeeyoaduX6Q5suEYnyZHcuudMnQ23_IML0pCrdVY4KmwqVTRuQXOgUXdlJmEU4IsD_PQJukZGzUSx0Y4XP5OYAYk74aAeC7f0m7EMe0kmoWr45rz3F8Es2FNeKhlYN_xXXmBjg_OVZ5lTWg3Hbs_EwWo3fql2-niU-F3ny0-gge2Wfba9QkpDozl9v2k4mxRzFxPMD_XJyaAT3p_Pp3P_Mxq4uqISDLFN5AVgW6MTYIdZGgTTqhOolmRvbl_YN1F_Jk1QiA3ruXI1xM7D4NkzQ_JE8UqMuYEy4amT3Qba8__T29pkoc1df6YjO4nCjBaW3hYg_RD90YdB-rU0wxFKIBI2j63DG09StMLXmIcSP3bQmMuSTI3gRbmIvUJYcP4mvTdL1dliREtGqqTp5x4qF7u_B6Bs03hs5jVnne4fv7wLwvm10IpzGdSJboUJ2MyvUjheFkn81uFwQlAQU43fw3BOAhCHsPlInAJESPty7C_MsBbdQe6QdOL26yxbh3rijpvEkcsp48nGvPpJ91kdxW9nSFreuQzfXQZKgHagA_HOTc87HQLaBO541xIW6_ShhQXqhH5xhIPI0RJ7odH49ge_c413QuRXUC8x4QlcHusbgqUYooVCrTbkHjs_mWXNjs0I5t8hQR8DEcFyLtzCO643CQvrR3DjkX5NJpEOiz-u5C3dD82NyIxeYFiSfJhFv0AS1Rdk0gBgPGn9EZq3LSvt39zjJGsBQOcRZPa8Z_7DRM4CFRik5rhD5whohyjZ_3-nOY1TX4qkw6oUGA3RrFcu2sznEgeY72J4921RjoAWySHCQM7emnnD8mL3Wpa-Ba24uRrcnxd-9ibuTbOyJI8C0r7WscMNwWqP8h8wlwfQ6939JeOv4USTbYQQfpGPdXkc5LaVG-fZ3z9-BIV04ScjBDXordkTy9ZsrhWJ0T_Ny0wdVIJdmdgbDdS4ZFKQHNoCkGD6o_NKdyBn4OLAoVMic-0RBBSBZ9qNlSwoK_zHcgRHzpY7nPAPCpBxOInex0UzHTfBJ8Av9CSUqgfN8cALS4yQM02YDTyKQYCErK6oL_Yv20M29C45OG-oaW-QmD2MWbJ4bEBuE4Fs3jB1gvoeZvOpNbsOENdc79KR6Fxr9NUFmgk69kXFJH9W5o6ORYveGt3xub96cwmXUPXQ9LA-dwVshn04S60VWZK4ApWbvuQIjfRcB8N4GDnZo9e3GU6_bZNntmlViPHg2gCyO9ulbGZ95hN-lJQlMv6Y-JDEfTybaA8O6imzDNosvFgQwQ-wprUw1wvn18M-juvgnrimJGVqUFpDYKWd79B3N83KUSgWxXWlmIAymPwpVzYRqMs1CFgT6mT6qUqjJ3Ol-mPJkmkv-Ez2DgkxxvVP4CLETuZXeGHM9Eh5YhQD7gsP65sRicpN5XFGL3zFgvdNoCtORvZSGQFZFmDx8uoQ-ZqsS7Xq1F3i5MT6KDGki3hcYaOVByGpjLlvBRKwl8p8_y47eZZM4YT2ocIQ6MtIJOcEL57v5d5AtW7-tuBeYWabEDNP5wM6G3kuyPowF2_mi7MqHYv4_tAufZNDSTnDlD3Ph_6a4UioiqOXo_jdB3cEBdedlWeb3Z5"
+              },
+              {
+                "arguments": "{\"doc_id\":\"INV-001\"}",
+                "call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b2511b2918087d0a3464e04da2257db",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+              "created_at": 1797591473.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511b1472887d0b533dfc62bba3928",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1428,
+              "output_tokens": 38,
+              "total_tokens": 1466,
+              "input_token_details": {
+                "cache_creation": 39,
+                "cache_read": 1386
+              },
+              "output_token_details": {
+                "reasoning": 15
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_5dc0a6cf-4cd3-4b55-91b7-d84a70ad01ab",
+            "tool_call_id": "call_bZuv5sl1WkUHrZbyghW5AiJC",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "**INV-001** lists a total of **$22,000.00**, including $2,000.00 in tax.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b2511b52f3c87d0bfa11a7199a1297a",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+              "created_at": 1797591476.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2511b4352c87d0a43d1885199422ae",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1580,
+              "output_tokens": 31,
+              "total_tokens": 1611,
+              "input_token_details": {
+                "cache_creation": 152,
+                "cache_read": 1425
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "tELL ME THE DETAILS of INV-001 in short concise explanation",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "lc_1271b2b4-7e18-4741-bf09-07b43ab1ab04"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"query\":\"Acme Corporation\"}",
+                "call_id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+                "name": "document_search",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b251204e65c87d0b9f7356262c8d3cd",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2512039b0887d0acdfc68eacbf06b3",
+              "created_at": 1797591555.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2512039b0887d0acdfc68eacbf06b3",
+            "tool_calls": [
+              {
+                "name": "document_search",
+                "args": {
+                  "query": "Acme Corporation"
+                },
+                "id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1749,
+              "output_tokens": 20,
+              "total_tokens": 1769,
+              "input_token_details": {
+                "cache_creation": 1746,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Found 1 document(s):\n\nDocument 1 (ID: INV-001):\nTitle: Invoice #12345\nType: invoice\nRelevance Score: 3.00\nPreview: \n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n            ...\n--------------------------------------------------\n",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_search",
+            "id": "lc_50cc0b93-74c0-46ab-8576-938aa93a0693",
+            "tool_call_id": "call_9wx54ryynsh2ih4XVAss4Ahs",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "arguments": "{\"doc_id\":\"INV-001\"}",
+                "call_id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+                "name": "document_reader",
+                "type": "function_call",
+                "id": "fc_015c55821b710ffb006b25120770f087d093d573d1f7050542",
+                "status": "completed"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2512066f8487d0b41b2f7d4c5010fc",
+              "created_at": 1797591558.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "tool_call"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2512066f8487d0b41b2f7d4c5010fc",
+            "tool_calls": [
+              {
+                "name": "document_reader",
+                "args": {
+                  "doc_id": "INV-001"
+                },
+                "id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1862,
+              "output_tokens": 21,
+              "total_tokens": 1883,
+              "input_token_details": {
+                "cache_creation": 113,
+                "cache_read": 1746
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Document INV-001:\n\n\n                Invoice #12345\n                Date: 2024-01-15\n                Client: Acme Corporation\n\n                Services Rendered:\n                - Consulting Services: $5,000\n                - Software Development: $12,500\n                - Support & Maintenance: $2,500\n\n                Subtotal: $20,000\n                Tax (10%): $2,000\n                Total: $22,000\n\n                Payment Terms: Net 30 days\n                ",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "document_reader",
+            "id": "lc_272311db-0973-4764-98b8-d595a1cbfe8f",
+            "tool_call_id": "call_li27TDXkHZ5JoFHGV9NE5V7d",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": [
+              {
+                "type": "text",
+                "text": "**INV-001 (Invoice #12345)** was issued to **Acme Corporation** on January 15, 2024.\n\n- Consulting: $5,000\n- Software development: $12,500\n- Support and maintenance: $2,500\n\n**Total due: $22,000** ($20,000 subtotal plus $2,000 in tax at 10%). Payment terms: **Net 30 days**.",
+                "annotations": [],
+                "id": "msg_015c55821b710ffb006b25120a15ec87d098b6e9f9af02f1fe",
+                "phase": "final_answer"
+              }
+            ],
+            "additional_kwargs": {},
+            "response_metadata": {
+              "id": "resp_015c55821b710ffb006b2512090fe887d09597e8c26c3d8e01",
+              "created_at": 1797591561.0,
+              "metadata": {},
+              "model": "gpt-6.2-sol",
+              "object": "response",
+              "service_tier": "default",
+              "status": "completed",
+              "model_provider": "openai",
+              "model_name": "gpt-6.2-sol",
+              "finish_reason": "completed",
+              "normalized_finish_reason": "stop"
+            },
+            "type": "ai",
+            "name": null,
+            "id": "resp_015c55821b710ffb006b2512090fe887d09597e8c26c3d8e01",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1997,
+              "output_tokens": 93,
+              "total_tokens": 2090,
+              "input_token_details": {
+                "cache_creation": 135,
+                "cache_read": 1859
+              },
+              "output_token_details": {
+                "reasoning": 0
+              }
+            }
+          }
+        ],
+        "structured_response": {
+          "original_length": 446,
+          "summary": "**INV-001 (Invoice #12345)** was issued to **Acme Corporation** on January 15, 2024. The total due is **$22,000**, with payment due in 30 days (Net 30).",
+          "key_points": [
+            "Consulting: $5,000; software development: $12,500; support and maintenance: $2,500.",
+            "Subtotal: $20,000; tax (10%): $2,000."
+          ],
+          "document_ids": [
+            "INV-001"
+          ],
+          "timestamp": "2026-12-18T00:00:00+00:00"
+        }
+      },
+      "tools_used": [
+        "document_reader",
+        "document_reader",
+        "calculator",
+        "document_search",
+        "document_reader",
+        "document_search",
+        "document_reader"
+      ],
+      "session_id": "ddef4072-83a7-4dde-a319-f48971608a94",
+      "user_id": "amol0909",
+      "actions_taken": [
+        "classify_intent",
+        "calculation_agent",
+        "classify_intent",
+        "qa_agent",
+        "classify_intent",
+        "summarization_agent"
+      ]
+    }
+  ],
+  "document_context": [
+    "INV-001",
+    "INV-002"
+  ],
+  "created_at": "2026-12-18T16:25:25.519482",
+  "last_updated": "2026-12-18T16:29:32.351733"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-12-15T17:46:33.118854",
+    "tool_name": "document_search",
+    "input": {
+      "query": "Prime Minister of India",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 2}"
+  }
+]

@@ -97,7 +97,9 @@ def create_calculator_tool(logger: ToolLogger):
 
             # Evaluate the expression
             result = eval(expression)
-            return f"Result: {result}"
+            #return f"Result: {result}"
+            logger.log_tool_use("calculator", {"expression": expression}, f"Successful tool call result: {str(result)}")
+            return str(result)
         except Exception as e:
             logger.log_tool_use("calculator", {"expression": expression}, f"Error: {e}")
             return f"Error evaluating expression: {e}"

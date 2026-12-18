@@ -1,0 +1,46 @@
+[
+  {
+    "timestamp": "2026-12-15T18:17:25.284112",
+    "tool_name": "document_search",
+    "input": {
+      "query": "Prime Minister of India",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 2}"
+  },
+  {
+    "timestamp": "2026-12-15T18:17:25.285065",
+    "tool_name": "document_search",
+    "input": {
+      "query": "Narendra Modi",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 0}"
+  },
+  {
+    "timestamp": "2026-12-15T18:17:28.711814",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "CLM-001"
+    },
+    "output": "{'found': True, 'doc_type': 'claim'}"
+  },
+  {
+    "timestamp": "2026-12-15T18:17:28.712814",
+    "tool_name": "document_reader",
+    "input": {
+      "doc_id": "INV-001"
+    },
+    "output": "{'found': True, 'doc_type': 'invoice'}"
+  }
+]

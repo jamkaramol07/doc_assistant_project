@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-12-15T18:00:31.550607",
+    "tool_name": "document_search",
+    "input": {
+      "query": "Nepal current prime minister PM",
+      "search_type": "keyword",
+      "doc_type": null,
+      "min_amount": null,
+      "max_amount": null,
+      "comparison": null,
+      "amount": null
+    },
+    "output": "{'results_count': 2}"
+  }
+]

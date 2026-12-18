@@ -20,7 +20,8 @@ class AnswerResponse(BaseModel):
     question: str = Field(description="The original user question (string)")
     answer: str = Field(description="The generated answer (string)")
     sources: List[str] = Field(default_factory=lambda: list, description="List of source document IDs used (list of strings)")
-    confidence: float = Field(default=0.0, description="Confidence level of the answer: Confidence score between 0 and 1 (float)")
+    #ge=0.0, le=1.0, description="Confidence level of the answer: Confidence score between 0 and 1 (float)"):
+    confidence: float = Field(default=0.0, description="Confidence level of the answer: Confidence score between 0 and 1 (float)", ge=0.0, le=1.0)
     timestamp: datetime = Field(default_factory=datetime.now, description="Timestamp of when the answer was generated: When the response was generated (datetime)")
 
 
@@ -54,7 +55,7 @@ class UpdateMemoryResponse(BaseModel):
 class UserIntent(BaseModel):
     """User intent classification"""
     intent_type: Literal["qa", "summarization", "calculation", "unknown"] = Field(description="The classified intent type (string)")
-    confidence: float = Field(default=0.0, description="Confidence score of the classification (float between 0 and 1)")
+    confidence: float = Field(default=0.0, description="Confidence score of the classification (float between 0 and 1)", ge=0.0, le=1.0)
     reasoning: str = Field(description="Explanation for the classification (string)")
 
 

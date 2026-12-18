@@ -11,8 +11,8 @@ wheels/
 
 # Private files/folders:
 .env
-logs/
-sessions/
+#logs/
+#sessions/
 
 # Local assignment materials
 /README.md
